@@ -195,6 +195,7 @@ chip_db: List[ChipInfo] = [
     # CH32V203
     # Note. These seem to actually all have 224K of flash, just the first 32, 64 or 128K being fast 
     ChipInfo("CH32V203F6T6", 32, 10, 144, "TSSOP20", CH32V203),
+    ChipInfo("CH32V203F6U6", 32, 10, 144, "QFN20X3", CH32V203),
     ChipInfo("CH32V203F8P6", 64, 20, 144, "TSSOP20", CH32V203),
     ChipInfo("CH32V203F8U6", 64, 20, 144, "QFN20X3", CH32V203),
     ChipInfo("CH32V203G6U6", 32, 10, 144, "QFN28X4", CH32V203),
@@ -332,6 +333,7 @@ known_openwchcore_variants: List[OpenWCHVariant] = [
     OpenWCHVariant("ch32v103r8t6", "CH32V10x/CH32V103R8T6", "variant_CH32V103R8T6.h", "-DCH32V10x_3V3"),
     OpenWCHVariant("ch32v203c6", "CH32V20x/CH32V203C6", "variant_CH32V203C6.h"),
     OpenWCHVariant("ch32v203c8", "CH32V20x/CH32V203C8", "variant_CH32V203C8.h"),
+    OpenWCHVariant("ch32v203f6u6", "CH32V20x/CH32V203F6U6", "variant_CH32V203F6U6.h"),
     OpenWCHVariant("ch32v203g6", "CH32V20x/CH32V203G6", "variant_CH32V203G6.h"),
     OpenWCHVariant("ch32v203g8", "CH32V20x/CH32V203G8", "variant_CH32V203G8.h"),
     OpenWCHVariant("ch32v203rb", "CH32V20x/CH32V203RB", "variant_CH32V203RB.h"),
